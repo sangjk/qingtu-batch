@@ -70,7 +70,7 @@ export const enUS: Record<string, string> = {
   'settings.shortcutsNone': 'No shortcuts yet',
 
   'about.title': 'About {name}',
-  'about.defaultDesc': 'A modern, reusable desktop shell template',
+  'about.defaultDesc': 'A lightweight pipeline-style batch image processor',
   'about.meta.design': 'Design:',
   'about.meta.source': 'Source:',
   'about.meta.stack': 'Stack:',
@@ -111,8 +111,6 @@ export const enUS: Record<string, string> = {
 
   'tray.show': 'Show window',
   'tray.quit': 'Quit',
-
-  'about.defaultDesc': 'A lightweight pipeline-style batch image processor',
 
   // Batch workbench
   'batch.pipeline': 'Action Pipeline',

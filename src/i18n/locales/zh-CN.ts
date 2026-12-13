@@ -77,7 +77,7 @@ export const zhCN: Record<string, string> = {
 
   // 关于 / 版本
   'about.title': '关于 {name}',
-  'about.defaultDesc': '现代化通用桌面级客户端外壳标准模板',
+  'about.defaultDesc': '轻图批处理 —— 流水线式批量图片处理工具，按顺序一次完成改尺寸、加水印、加边框、转格式与压缩、色彩调整。纯本地运算，不上传、不登录。',
   'about.meta.design': '设计规范:',
   'about.meta.source': '主源码:',
   'about.meta.stack': '框架支持:',
@@ -121,9 +121,6 @@ export const zhCN: Record<string, string> = {
   // 托盘
   'tray.show': '显示主窗口',
   'tray.quit': '退出',
-
-  // 关于 / 版本描述（软件身份）
-  'about.defaultDesc': '轻图批处理 —— 流水线式批量图片处理工具，按顺序一次完成改尺寸、加水印、加边框、转格式与压缩、色彩调整。纯本地运算，不上传、不登录。',
 
   // ===== 轻图批处理 · 业务文案 ==========================================
   // 动作名称
